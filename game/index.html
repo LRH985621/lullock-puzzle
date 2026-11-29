@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="stage" class="stage">
+  <button id="sound-toggle" class="sound-toggle" type="button" aria-pressed="true">sound on</button>
+  <div id="canvas-frame" class="canvas-frame">
+    <canvas id="game-canvas" width="1280" height="800"></canvas>
+  </div>
+  <div id="caption" class="caption">
+    <p id="progress" class="progress">seven dreams awake</p>
+    <p id="hint" class="hint"></p>
+  </div>
+  <button id="begin-again" class="begin-again" type="button" hidden>begin again</button>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
